@@ -1,0 +1,6 @@
+# Login, cache e dados de quem usa: nunca vão para o repositório
+data/
+node_modules/
+.claude/
+.env*
+*.log
